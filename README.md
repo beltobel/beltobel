@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @beltobel
-- 👀 I’m interested in data Engineering, full-stack web developer, software engineer
-- 🌱 I’m currently learning web3, AI, ML, Full sack, and software engineering
+- 👀 I’m interested in data Engineering, full-stack web development, and software engineer
+- 🌱 I’m currently learning web3, AI, ML, Fullsack, and software engineering
 - 💞️ I’m looking to collaborate on GitHub, pramp, Hacker Rank, and leetcode 
-- 📫 How to reach me ...
+- 📫 How to reach me ... beletebogale2@gmail.com, telegram: @Bell_to_bell
 
 <!---
 beltobel/beltobel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
